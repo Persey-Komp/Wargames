@@ -43,5 +43,5 @@ Seeded weather, partisans in occupied provinces, real-world PMCs (who hires whom
 ## v5
 Options: `--no-armistice`, `--nukes` (also lobby checkboxes). Rail network with troop trains. Gains now restore morale; a side holding a net territorial gain cannot collapse from exhaustion. Synth sound effects. OSTs: add files to `ost/` and map them in `data/music.json`. Custom scenarios save in the browser; export to back them up (add an `ost` field to give one its own track).
 
-## v6
+## v5 Pre-release
 Lobby > SETTINGS edits AI providers and keys, tuning, nations, PMCs, factions, the music map and uploads tracks. Previous versions of edited data files are kept as `.bak`. Presets collapse.
