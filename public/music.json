@@ -1,0 +1,14 @@
+{
+ "default": "ost/default.mp3",
+ "GRC-TUR": "ost/aegean.mp3",
+ "IND-PAK": "ost/kashmir.mp3",
+ "TWN-CHN": "ost/taiwan.mp3",
+ "UKR-RUS": "ost/donbas.mp3",
+ "KOR-PRK": "ost/korea.mp3",
+ "SAU-IRN": "ost/gulf.mp3",
+ "ISR-IRN": "ost/levant.mp3",
+ "SDN-RSF": "ost/sudan.mp3",
+ "SOM-SHB": "ost/somalia.mp3",
+ "LBY-LNA": "ost/libya.mp3",
+ "COD-M23": "ost/congo.mp3"
+}

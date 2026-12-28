@@ -1,0 +1,9 @@
+{
+ "weather_rate": 0.25,
+ "partisan_strength": 1,
+ "rail_speed": 450,
+ "rail_capacity": 1,
+ "sealift_capacity": 1,
+ "exhaustion_rate": 1,
+ "morale_recovery": 1
+}

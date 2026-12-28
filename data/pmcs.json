@@ -1,0 +1,81 @@
+{
+ "Africa Corps (Wagner successor)": [
+  [
+   "MLI",
+   "NER",
+   "LNA",
+   "RUS"
+  ],
+  3,
+  "sof",
+  6
+ ],
+ "Redut": [
+  [
+   "RUS"
+  ],
+  3,
+  "inf",
+  5
+ ],
+ "Constellis": [
+  [
+   "USA",
+   "SOM",
+   "SAU",
+   "ISR"
+  ],
+  2,
+  "sof",
+  5
+ ],
+ "Amentum": [
+  [
+   "USA",
+   "SOM",
+   "COD"
+  ],
+  2,
+  "inf",
+  4
+ ],
+ "SADAT": [
+  [
+   "TUR",
+   "LBY",
+   "SOM",
+   "AZE"
+  ],
+  2,
+  "sof",
+  4
+ ],
+ "Agemira": [
+  [
+   "COD"
+  ],
+  1,
+  "sof",
+  3
+ ],
+ "Dyck Advisory Group": [
+  [
+   "SOM",
+   "ETH",
+   "COD"
+  ],
+  1,
+  "sof",
+  3
+ ],
+ "Frontier Services Group": [
+  [
+   "CHN",
+   "SOM",
+   "COD"
+  ],
+  2,
+  "inf",
+  3
+ ]
+}
